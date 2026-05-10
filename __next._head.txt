@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[77789,["/propozice-medima-next/_next/static/chunks/0_-fawwhuz61x.js","/propozice-medima-next/_next/static/chunks/01ws5v57q8u~k.js"],"ViewportBoundary"]
+3:I[77789,["/propozice-medima-next/_next/static/chunks/0_-fawwhuz61x.js","/propozice-medima-next/_next/static/chunks/01ws5v57q8u~k.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"MEDIMA.cz — internetové zázemí pro české zdravotnictví | Plzeň"}],["$","meta","1",{"name":"description","content":"Katalog odkazů, hosting, e-mail a domény pro lékaře, farmaceuty a zdravotnické školy. Provozuje MEDIMARKET s.r.o. z Plzně, na trhu od roku 2001."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"iceSoAL0kntz_mV3zqOmh"}
